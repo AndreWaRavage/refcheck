@@ -1,0 +1,185 @@
+{
+  "params": {
+    "cmd": "ablate",
+    "dois": [
+      "10.1038/s41586-020-2649-2",
+      "10.1371/journal.pone.0000308",
+      "10.1093/nar/gky1106",
+      "10.1186/s13059-021-02395-y",
+      "10.1126/science.aar7204",
+      "10.1103/PhysRevLett.116.061102",
+      "10.1016/j.cell.2018.03.062",
+      "10.7554/eLife.32822"
+    ],
+    "out": "out/ablate_8papers.json",
+    "no_llm": true
+  },
+  "papers": [
+    {
+      "citing": "10.1038/s41586-020-2649-2",
+      "n_refs": 57,
+      "n_truth": 35,
+      "leak": 0,
+      "n_eval": 35,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 35
+        },
+        "B2_regex_triplet": {
+          "hit": 7,
+          "wrong": 0,
+          "none": 28
+        }
+      }
+    },
+    {
+      "citing": "10.1371/journal.pone.0000308",
+      "n_refs": 37,
+      "n_truth": 33,
+      "leak": 0,
+      "n_eval": 33,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 33
+        },
+        "B2_regex_triplet": {
+          "hit": 1,
+          "wrong": 0,
+          "none": 32
+        }
+      }
+    },
+    {
+      "citing": "10.1093/nar/gky1106",
+      "n_refs": 41,
+      "n_truth": 40,
+      "leak": 0,
+      "n_eval": 40,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 40
+        },
+        "B2_regex_triplet": {
+          "hit": 7,
+          "wrong": 2,
+          "none": 31
+        }
+      }
+    },
+    {
+      "citing": "10.1186/s13059-021-02395-y",
+      "n_refs": 21,
+      "n_truth": 17,
+      "leak": 14,
+      "n_eval": 3,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 3
+        },
+        "B2_regex_triplet": {
+          "hit": 2,
+          "wrong": 1,
+          "none": 0
+        }
+      }
+    },
+    {
+      "citing": "10.1126/science.aar7204",
+      "n_refs": 76,
+      "n_truth": 59,
+      "leak": 0,
+      "n_eval": 59,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 59
+        },
+        "B2_regex_triplet": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 59
+        }
+      }
+    },
+    {
+      "citing": "10.1103/PhysRevLett.116.061102",
+      "n_refs": 100,
+      "n_truth": 88,
+      "leak": 0,
+      "n_eval": 88,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 88
+        },
+        "B2_regex_triplet": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 88
+        }
+      }
+    },
+    {
+      "citing": "10.1016/j.cell.2018.03.062",
+      "n_refs": 68,
+      "n_truth": 67,
+      "leak": 0,
+      "n_eval": 67,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 67
+        },
+        "B2_regex_triplet": {
+          "hit": 28,
+          "wrong": 0,
+          "none": 39
+        }
+      }
+    },
+    {
+      "citing": "10.7554/eLife.32822",
+      "n_refs": 126,
+      "n_truth": 80,
+      "leak": 0,
+      "n_eval": 80,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 80
+        },
+        "B2_regex_triplet": {
+          "hit": 42,
+          "wrong": 9,
+          "none": 29
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "B1_regex_doi": {
+      "n": 405,
+      "hit": 0,
+      "wrong": 0,
+      "none": 405
+    },
+    "B2_regex_triplet": {
+      "n": 405,
+      "hit": 87,
+      "wrong": 12,
+      "none": 306
+    }
+  }
+}

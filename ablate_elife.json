@@ -1,0 +1,60 @@
+{
+  "params": {
+    "cmd": "ablate",
+    "dois": [
+      "10.7554/eLife.32822"
+    ],
+    "out": "out/ablate_elife.json",
+    "no_llm": false,
+    "batch": 8,
+    "pick_batch": 6,
+    "no_pick": true
+  },
+  "papers": [
+    {
+      "citing": "10.7554/eLife.32822",
+      "n_refs": 126,
+      "n_truth": 80,
+      "leak": 0,
+      "no_text": 0,
+      "n_eval": 80,
+      "result": {
+        "B1_regex_doi": {
+          "hit": 0,
+          "wrong": 0,
+          "none": 80
+        },
+        "B2_regex_triplet": {
+          "hit": 40,
+          "wrong": 8,
+          "none": 32
+        },
+        "B3_llm_triplet": {
+          "hit": 53,
+          "wrong": 9,
+          "none": 18
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "B1_regex_doi": {
+      "n": 80,
+      "hit": 0,
+      "wrong": 0,
+      "none": 80
+    },
+    "B2_regex_triplet": {
+      "n": 80,
+      "hit": 40,
+      "wrong": 8,
+      "none": 32
+    },
+    "B3_llm_triplet": {
+      "n": 80,
+      "hit": 53,
+      "wrong": 9,
+      "none": 18
+    }
+  }
+}
